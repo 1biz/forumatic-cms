@@ -1,0 +1,23 @@
+{
+  "title": "AI w polskich firmach: mało wdrożeń, dużo pytań o wyniki",
+  "lead": "GUS podaje, że w 2024 r. AI stosowało 5,9 proc. polskich firm. Raporty PIE i EY pokazują rozbieżności w danych i pytania o to, jak mierzyć efekty wdrożeń.",
+  "slug": "technologia-f-ai-w-polskich-firmach-wdrozenia",
+  "category": "Technologia",
+  "categorySlug": "technologia",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-11T08:15:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/gbafd36f00be7d7185dea947c64a221614faa814493ac9659005ded187d810dd4174628bcb3f4cc869c65517c65fc91690c60ef705145f9d262d7ca074d4e1039_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Z AI korzysta mniej niż co szósta firma w Polsce, a pozostałe nie planują jej wdrażać (Polski Instytut Ekonomiczny)",
+      "url": "https://pie.net.pl/z-ai-korzysta-mniej-niz-co-szosta-firma-w-polsce-a-pozostale-nie-planuja-jej-wdrazac/"
+    },
+    {
+      "title": "Raport EY: Jak polskie firmy wdrażają AI? (EY Polska)",
+      "url": "https://www.ey.com/pl_pl/insights/ai/raport-ey-jak-polskie-firmy-wdrazaja-ai-gc-fy26"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Wynagrodzenia w sektorze przedsiębiorstw rosną o 6,1 proc., zatrudnienie spada",
+  "lead": "Przeciętne wynagrodzenie brutto w sektorze przedsiębiorstw w październiku 2026 r. było o 6,1 proc. wyższe niż rok wcześniej. Zatrudnienie w tym samym czasie spadło o 0,7 proc.",
+  "slug": "gospodarka-f-wynagrodzenia-pazdziernik-2026",
+  "category": "Gospodarka",
+  "categorySlug": "gospodarka",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-17T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g0cbf286f47c486be86440fcf66263d58acb3e1449bb73536f3224d8ba9d93479c27ec71d405c092986be2d96b6e0fdc33ffb54430794cf9439f646dd999f7435_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "GUS: Przeciętne zatrudnienie i wynagrodzenie w sektorze przedsiębiorstw w październiku 2026 r.",
+      "url": "https://publikacje.new.stat.gov.pl/portal-publikacje/przecietne-zatrudnienie-i-wynagrodzenie-w-sektorze-przedsiebiorstw-w-pazdzierniku-2026-r"
+    },
+    {
+      "title": "Faktura.pl: Inflacja spadła do 3,1 proc. Paliwa tanieją, ale prognozy na 2027 rok nie są już tak dobre",
+      "url": "https://portal.faktura.pl/finanse/zadbaj-o-swoj-portfel/inflacja-listopad-2026-dane-gus-prognozy-2027/"
+    }
+  ]
+}

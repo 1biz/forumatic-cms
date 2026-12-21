@@ -1,0 +1,31 @@
+{
+  "title": "Kultura w 2025 roku: więcej pieniędzy, więcej widzów, mniej premier",
+  "lead": "Publiczne wydatki na kulturę przekroczyły 22,8 mld zł, a gospodarstwa domowe wydały na nią o 12,3 proc. więcej. Dane GUS pokazują, gdzie publiczność wraca najchętniej.",
+  "slug": "czas-wolny-f-kultura-2025-wydatki-frekwencja",
+  "category": "Czas wolny",
+  "categorySlug": "czas-wolny",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-16T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/ga137e644ffb8dd854717409d252a05356d76dd89d554ddcec9fafa3257e1c6cd91172864354fa1c8f405d1af49a7b9fe6b791f1fd91b8a70c14ca3be5e7ddc0b_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Kultura w Polsce: wydatki wzrosły do 22,8 mld zł (Manager+, dane GUS)",
+      "url": "https://managerplus.pl/na-kulture-poszlo-228-mld-zl-samorzady-finansuja-ponad-dwie-trzecie-wydatkow-23050"
+    },
+    {
+      "title": "GUS: Liczba widzów w teatrach i instytucjach muzycznych wzrosła o 6,7% r/r w 2025 r. (ISBnews, Biznes24)",
+      "url": "https://biznes24.pl/gus-liczba-widzow-w-teatrach-i-instytucjach-muzycznych-wzrosla-o-67-r-r-w-2025-r/"
+    },
+    {
+      "title": "GUS: w 2025 r. muzea zwiedziło 46,2 mln osób (PAP, dzieje.pl)",
+      "url": "https://dzieje.pl/wiadomosci/gus-w-2025-r-muzea-zwiedzilo-462-mln-osob-czyli-o-42-proc-wiecej-niz-w-2024-r"
+    },
+    {
+      "title": "Wydatki na kulturę w 2024 r. według GUS (CheckPRESS)",
+      "url": "https://checkpress.pl/artykul/wydatki-na-kulture-przekroczyly-n2045384"
+    }
+  ]
+}

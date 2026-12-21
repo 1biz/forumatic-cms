@@ -1,0 +1,23 @@
+{
+  "title": "Centra danych a prąd: ile mocy potrzebuje Polska",
+  "lead": "Polski rynek centrów danych ma dziś około 200 MW mocy. Prognozy mówią o gigawatach do 2040 r., a pytanie brzmi, czy sieć energetyczna nadąży za zapotrzebowaniem AI.",
+  "slug": "technologia-f-centra-danych-moc-energia-polska",
+  "category": "Technologia",
+  "categorySlug": "technologia",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-18T10:00:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g2481e8298edd985a002e5d14f30b3d27813224f60d27032e9d06b4e0fa80ca877a088b8c1bf3e09cddac5288ca7af36ae7cacc04bad43e939725674e75641828_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Energochłonna era AI: czy polska sieć wytrzyma obciążenie 5 GW? (Obiekty)",
+      "url": "https://www.obiekty.org/post/energochlonna-era-ai-polskie-centrum-danych-5gw"
+    },
+    {
+      "title": "Światowy boom na centra danych nie omija Polski (CRN)",
+      "url": "https://crn.pl/artykuly/swiatowy-boom-na-centra-danych-nie-omija-polski/2/"
+    }
+  ]
+}

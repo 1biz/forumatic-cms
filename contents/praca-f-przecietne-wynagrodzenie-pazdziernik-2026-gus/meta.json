@@ -1,0 +1,23 @@
+{
+  "title": "Przeciętne wynagrodzenie w październiku 2026: 9405 zł brutto",
+  "lead": "GUS podał, że przeciętne wynagrodzenie brutto w sektorze przedsiębiorstw w październiku 2026 roku wyniosło 9405,19 zł, czyli o 6,1 proc. więcej rok do roku. Zatrudnienie spadło o 0,7 proc.",
+  "slug": "praca-f-przecietne-wynagrodzenie-pazdziernik-2026-gus",
+  "category": "Praca",
+  "categorySlug": "praca",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-12T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/gbfb438b97bfc8ac194efe1761efc5468d92fae30053fbd9026064eb643564f14986e568e01a5793bb72f030ac31bcbc33ae05b050791976af8ea4b866dbc3240_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "GUS rynek pracy październik 2026 (zestawienie DaneHR)",
+      "url": "https://danehr.pl/raporty/gus-rynek-pracy-10-2026"
+    },
+    {
+      "title": "Średnia krajowa październik 2026: 9 405 zł brutto — finwire.pl",
+      "url": "https://finwire.pl/przecietne-wynagrodzenie"
+    }
+  ]
+}

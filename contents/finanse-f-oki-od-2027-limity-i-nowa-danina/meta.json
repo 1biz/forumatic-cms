@@ -1,0 +1,23 @@
+{
+  "title": "OKI od 2027 r.: limity 100 tys. zł, koniec Belki i nowa danina od aktywów",
+  "lead": "Sejm uchwalił ustawę o Osobistych Kontach Inwestycyjnych. Od 1 stycznia 2027 r. część zysków może być zwolniona z podatku Belki, ale pojawi się nowy mechanizm dla nadwyżek.",
+  "slug": "finanse-f-oki-od-2027-limity-i-nowa-danina",
+  "category": "Finanse",
+  "categorySlug": "finanse",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-17T09:30:00+01:00",
+  "readingMinutes": 4,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g91ec4b37f0b332b835e046d1a5c970fe2c279636d9755f639ee06f210587f5b02fee745b966d087eff2c4b5993adabe1a8adf2bed5492cac3a3d81c302af4879_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Podatek Belki idzie do kosza. Sejm przyjął ustawę, ale jak zwykle jest haczyk - INNPoland.pl",
+      "url": "https://innpoland.pl/228193,podatek-belki-ustawa-sejm"
+    },
+    {
+      "title": "Poznaliśmy projekt ustawy o OKI. Belki nie będzie, ale pojawi się nowy podatek - Bankier.pl",
+      "url": "https://www.bankier.pl/wiadomosc/Poznalismy-projekt-ustawy-o-OKI-Belki-nie-bedzie-ale-pojawi-sie-nowy-podatek-9050396.html"
+    }
+  ]
+}

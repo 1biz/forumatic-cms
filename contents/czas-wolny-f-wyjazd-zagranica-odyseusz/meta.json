@@ -1,0 +1,31 @@
+{
+  "title": "Wyjazd za granicę: ćwierć Polaków planuje podróż, a MSZ radzi ją zgłosić",
+  "lead": "Za granicę chce pojechać 26 proc. badanych, według danych ZBP. Oficjalny system Odyseusz pozwala zarejestrować podróż i śledzić informacje o bezpieczeństwie kraju.",
+  "slug": "czas-wolny-f-wyjazd-zagranica-odyseusz",
+  "category": "Czas wolny",
+  "categorySlug": "czas-wolny",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-18T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g68e3442159c984e9681424111ecf0f72009bd927b47e445c0c8a8a97e5391e61e28467da69ec2ee2c1c1587059dd247eb57eb0b5881181c20492a6f97dd3abcb_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Tyle Polacy planują wydać na wakacje (TVN24 Biznes, raport ZBP)",
+      "url": "https://tvn24.pl/biznes/turystyka/wakacje-2026-tyle-polacy-chca-wydac-na-wypoczynek-raport-st9114396"
+    },
+    {
+      "title": "Ponad 5 tys. zł za urlop – jak Polacy planują spędzić wakacje? (ZBP)",
+      "url": "https://www.zbp.pl/aktualnosci/wydarzenia/wakacyjny-portfel-polakow-2026"
+    },
+    {
+      "title": "Zgłoś pobyt za granicą – system Odyseusz (gov.pl)",
+      "url": "https://www.gov.pl/web/gov/zglos-pobyt-za-granica-system-odyseusz"
+    },
+    {
+      "title": "Polacy na wakacjach 2026. W poszukiwaniu świętego spokoju (Pollster)",
+      "url": "https://pollster.pl/raporty/polacy-na-wakacjach-2026"
+    }
+  ]
+}

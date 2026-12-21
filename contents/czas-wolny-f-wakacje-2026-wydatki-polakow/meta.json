@@ -1,0 +1,27 @@
+{
+  "title": "Wakacje 2026: Polacy planują wydać więcej, ale wolą pewność niż ryzyko",
+  "lead": "Średni wydatek na urlop wzrósł do 2042 zł na osobę. Z raportów ZBP, Pollstera i TVN24 wynika, że budżety wakacyjne są coraz bardziej przemyślane, a kredyt zostaje na uboczu.",
+  "slug": "czas-wolny-f-wakacje-2026-wydatki-polakow",
+  "category": "Czas wolny",
+  "categorySlug": "czas-wolny",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-15T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/g9e25afeae6af7b065219faa1a27bbe936e1ec143f50fb03f8c66b58e80745a03605db4e9ab193e7408680d728397d829682eb76d335544cc36c3fcfb3cda43d0_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Ponad 5 tys. zł za urlop – jak Polacy planują spędzić wakacje? (ZBP)",
+      "url": "https://www.zbp.pl/aktualnosci/wydarzenia/wakacyjny-portfel-polakow-2026"
+    },
+    {
+      "title": "Polacy na wakacjach 2026. W poszukiwaniu świętego spokoju (Pollster)",
+      "url": "https://pollster.pl/raporty/polacy-na-wakacjach-2026"
+    },
+    {
+      "title": "Tyle Polacy planują wydać na wakacje (TVN24 Biznes)",
+      "url": "https://tvn24.pl/biznes/turystyka/wakacje-2026-tyle-polacy-chca-wydac-na-wypoczynek-raport-st9114396"
+    }
+  ]
+}

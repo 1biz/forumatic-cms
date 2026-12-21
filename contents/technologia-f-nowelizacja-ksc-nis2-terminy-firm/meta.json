@@ -1,0 +1,23 @@
+{
+  "title": "Nowelizacja ustawy o KSC: terminy, które dotyczą firm",
+  "lead": "Nowelizacja ustawy o KSC wdraża NIS2. Wpis do wykazu minął 3 października 2026 r., a wdrożenie obowiązków, w tym SZBI, trzeba zakończyć do 3 kwietnia 2027 r.",
+  "slug": "technologia-f-nowelizacja-ksc-nis2-terminy-firm",
+  "category": "Technologia",
+  "categorySlug": "technologia",
+  "author": "Redakcja forumatic.pl",
+  "publishedAt": "2026-12-15T09:30:00+01:00",
+  "readingMinutes": 3,
+  "draft": false,
+  "coverImage": "https://pixabay.com/get/gc17136684377796e21ba9a0c9c9a9c34b3c7e10b70e40e6daa5c6e7af313240fe0f8255cc4df24a4c1416567565b4aa300c78da90b6712bfb6e18344527bbab2_1280.jpg",
+  "useCoverImage": true,
+  "sources": [
+    {
+      "title": "Nowelizacja ustawy o krajowym systemie cyberbezpieczeństwa (KSC) – obowiązki podmiotów kluczowych i ważnych (gov.pl, Baza wiedzy)",
+      "url": "https://www.gov.pl/web/baza-wiedzy/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---obowiazki-podmiotow-kluczowych-i-waznych"
+    },
+    {
+      "title": "Ustawa o KSC w 2026 roku: Jak polskie prawo wdraża NIS 2? (Trecom)",
+      "url": "https://www.trecom.pl/ustawa-o-ksc-w-2026-roku-jak-polskie-prawo-wdraza-nis-2/"
+    }
+  ]
+}
